@@ -5,3 +5,4 @@
 ---
 ## [Link to projects screen](./Projects)
 ## [Link to patterns](./Patterns)
+## [Link to notes](./Notes)
